@@ -1,37 +1,25 @@
-
 {
   "notices": [
     {
-      "id": "development-v5.2.3",
+      "id": "release-v5.2.5",
       "active": true,
       "level": "info",
-      "title": "V5.2.3 in Development: Active Tasks Monitoring",
-      "message": "Proxmox Extended Sensors V5.2.3 is in development! This update introduces new Active Tasks sensors for Proxmox VE and Proxmox Backup Server, allowing Home Assistant to monitor running operations and detect task completion. The release also includes fixes for guest migration cleanup, disk identification, SMART compatibility and entity configuration persistence.",
+      "title": "V5.2.5 Hotfix Release Now Available",
+      "message": "Proxmox Extended Sensors V5.2.5 is now available through HACS. This hotfix resolves a Home Assistant thread-safety issue affecting periodic sidecar version checks. No sidecar update is required if you are already running Sidecar V1.0.0.",
       "es": {
-        "title": "V5.2.3 en desarrollo: monitorización de tareas activas",
-        "message": "¡Proxmox Extended Sensors V5.2.3 está en desarrollo! Esta actualización incorpora nuevos sensores Active Tasks para Proxmox VE y Proxmox Backup Server, que permiten supervisar operaciones en ejecución y detectar su finalización desde Home Assistant. La versión también incluye correcciones en la limpieza de dispositivos tras migraciones, identificación de discos, compatibilidad SMART y conservación de la configuración de entidades."
+        "title": "V5.2.5 Hotfix ya disponible",
+        "message": "Proxmox Extended Sensors V5.2.5 ya está disponible a través de HACS. Esta versión corrige un problema de seguridad entre hilos de Home Assistant que afectaba a la comprobación periódica de versiones del sidecar. No es necesario actualizar el sidecar si ya tienes instalada la versión V1.0.0."
       }
     },
     {
-      "id": "v5.2.3-pve-active-tasks",
+      "id": "proxmox-windows",
       "active": true,
       "level": "info",
-      "title": "New: PVE Active Tasks Sensors",
-      "message": "Monitor active Proxmox VE tasks directly from Home Assistant. The new sensors provide visibility into running operations, including VM and container backup jobs, and help detect when tasks finish. This makes it easier to build automations that react to task completion without relying on fixed waiting times.",
+      "title": "Proxmox Extended Sensors for Windows",
+      "message": "We’re committed to making Proxmox administration and monitoring more accessible to administrators and homelab enthusiasts with a clear, easy-to-use native Windows app. We want tasks such as creating a virtual machine or an LXC container to be guided step by step, so that beginners can complete them without relying on community scripts or struggling with hard-to-understand settings. The application will show the status of your infrastructure and its sensors, helping you spot problems and act in time. We’re also designing a secure way to connect to and monitor remote Proxmox environments.",
       "es": {
-        "title": "Novedad: sensores Active Tasks para PVE",
-        "message": "Supervisa las tareas activas de Proxmox VE directamente desde Home Assistant. Los nuevos sensores permiten conocer las operaciones en ejecución, incluidos los trabajos de backup de máquinas virtuales y contenedores, y detectar cuándo finalizan. Esto facilita crear automatizaciones que reaccionen al fin de una tarea sin depender de tiempos de espera fijos."
-      }
-    },
-    {
-      "id": "v5.2.3-pbs-active-tasks",
-      "active": true,
-      "level": "info",
-      "title": "New: PBS Active Tasks Sensors",
-      "message": "Proxmox Backup Server now has independent Active Tasks sensors in Home Assistant. Monitor running backup and maintenance operations, including garbage collection, pruning and verification tasks, and detect their completion. These sensors improve job tracking and enable more precise maintenance automations.",
-      "es": {
-        "title": "Novedad: sensores Active Tasks para PBS",
-        "message": "Proxmox Backup Server incorpora sensores Active Tasks independientes en Home Assistant. Permiten supervisar las operaciones de backup y mantenimiento en ejecución, incluidos los trabajos de Garbage Collection, Prune y Verify, y detectar su finalización. Estos sensores mejoran el seguimiento de los trabajos y permiten crear automatizaciones de mantenimiento más precisas."
+        "title": "Proxmox Extended Sensors for Windows",
+        "message": "Estamos decididos a acercar la administración y la supervisión de Proxmox a administradores y entusiastas de los homelabs, con una aplicación nativa para Windows, clara y fácil de usar. Queremos que tareas como crear una máquina virtual o un contenedor LXC estén guiadas paso a paso, para que también quienes empiezan puedan realizarlas sin depender de scripts comunitarios ni enfrentarse a configuraciones difíciles de entender. La aplicación mostrará el estado de la infraestructura y sus sensores, y ayudará a detectar problemas para que puedas actuar a tiempo. También estamos diseñando una forma segura de conectar y supervisar instalaciones remotas."
       }
     }
   ]
